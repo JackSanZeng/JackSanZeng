@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+I’m Jack, and I’ll be sharing some technical projects here.
+
+
 <!--
 **JackSanZeng/JackSanZeng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
