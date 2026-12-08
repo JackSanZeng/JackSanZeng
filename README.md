@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I’m Jack, and I’ll be sharing some technical projects here.
+I’m Jack, and I’ll be sharing some technical projects here, along with some insights and practical experiences on enterprise AI transformation.
 
 
 <!--
